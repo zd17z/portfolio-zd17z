@@ -2,16 +2,16 @@
 
 An interactive portfolio you play instead of scroll. Pick a map, lock in, and walk through a career timeline in real-time 3D, in the browser.
 
-**Live:** https://zay-davidson.vercel.app
+**Live:** https://portfolio-zd17.vercel.app
 
 > Source is private. This repository is the public overview.
 
 ## Highlights
 
-- **Rust → WebAssembly, no game engine.** A custom WebGL renderer handles skinned characters, animation clips, multi-layer terrain blending and particle effects.
+- **Rust → WebAssembly, no game engine.** A custom WebGL2 renderer handles skinned characters, animation clips, multi-layer terrain blending and particle effects.
 - **Effects rebuilt from original data.** Structure crystals, nexus destruction and end-of-game banners are reconstructed at runtime from the original effect definitions, not re-drawn or generated.
-- **Built for every screen.** Device-aware model sizes, lazy loading after the player commits to a match, and reduced-motion support.
-- **Verified on every change.** Formatting, linting, unit tests and browser tests at desktop and phone sizes run before each release; each release is tagged and can be rolled back in one step.
+- **Built for every screen.** Device-aware asset selection and background loading when matchmaking begins, plus reduced-motion support.
+- **Verified on every change.** Each release passes independent Rust and browser checks across desktop and mobile viewports, and is tagged so it can be rolled back in one step. The latest verified release passed 67 Rust tests and 64 browser tests.
 
 ## How it's built
 
@@ -32,7 +32,7 @@ flowchart LR
 
 ## Stack
 
-Rust · WebAssembly · WebGL · wasm-bindgen · Playwright · GitHub Actions · Vercel
+Rust · WebAssembly · WebGL2 · wasm-bindgen · Playwright · GitHub Actions · Vercel
 
 ---
 

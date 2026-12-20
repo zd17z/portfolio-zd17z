@@ -13,6 +13,13 @@ An interactive portfolio you play instead of scroll. Pick a map, lock in, and wa
 - **Built for every screen.** Device-aware asset selection and background loading when matchmaking begins, plus reduced-motion support.
 - **Verified on every change.** Each release passes independent Rust and browser checks across desktop and mobile viewports, and is tagged so it can be rolled back in one step. The latest verified release passed 67 Rust tests and 64 browser tests.
 
+## What keeps it smooth
+
+- **Small app, separate models.** The compiled Rust app is about 0.9 MB, and the 3D models download separately.
+- **Models wait until they're needed.** Browsing the lobby downloads no 3D models. They start when you search for a match or open a 3D chapter from a direct link.
+- **Off-camera work is skipped.** I don't draw map pieces, towers or minions that are outside the camera's view.
+- **Lighter on phones.** I cap the 3D resolution, with a lower cap on touch devices, and phones get a smaller modern Summoner's Rift (about 18 MB instead of 83 MB).
+
 ## How it's built
 
 A multi-agent workflow I designed and direct:
